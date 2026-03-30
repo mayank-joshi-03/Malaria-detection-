@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+malaria_env/
+*.pth
+*.pt
+cell_crops*/
+dataset_v2/
+fold_*/
+images/
+kfold_runs/
+runs*/
